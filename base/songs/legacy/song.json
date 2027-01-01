@@ -1,0 +1,17 @@
+{
+ "name": "Legacy",
+ "order": 5,
+ "bpm": 156,
+ "stage": "callejon-noche",
+ "color": [
+  0.6,
+  0.3,
+  1
+ ],
+ "difficulties": [
+  "Facil",
+  "Normal",
+  "Dificil"
+ ],
+ "offset": 0
+}

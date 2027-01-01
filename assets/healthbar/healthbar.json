@@ -1,0 +1,19 @@
+{
+ "frame": "frame.png",
+ "fill": "fill.png",
+ "width": 620,
+ "height": 26,
+ "y": 648,
+ "pad": 8,
+ "left": [
+  1,
+  0,
+  0.16
+ ],
+ "right": [
+  0.4,
+  1,
+  0.2
+ ],
+ "slice": 24
+}

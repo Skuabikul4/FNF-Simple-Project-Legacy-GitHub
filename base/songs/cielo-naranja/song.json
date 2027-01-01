@@ -1,0 +1,17 @@
+{
+ "name": "Cielo Naranja",
+ "order": 2,
+ "bpm": 118,
+ "stage": "atardecer",
+ "color": [
+  0.95,
+  0.45,
+  0.35
+ ],
+ "difficulties": [
+  "Facil",
+  "Normal",
+  "Dificil"
+ ],
+ "offset": 0
+}

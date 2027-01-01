@@ -1,0 +1,63 @@
+{
+ "size": 116,
+ "res": 2,
+ "anims": {
+  "note": {
+   "fps": 0,
+   "res": 2
+  },
+  "static": {
+   "fps": 0,
+   "res": 2
+  },
+  "press": {
+   "fps": 24,
+   "res": 2
+  },
+  "confirm": {
+   "fps": 22,
+   "loop": 2,
+   "res": 2
+  },
+  "hold": {
+   "fps": 0,
+   "res": 2
+  },
+  "holdend": {
+   "fps": 0,
+   "res": 2
+  },
+  "gold": {
+   "fps": 0,
+   "res": 2
+  },
+  "ghost": {
+   "fps": 0,
+   "res": 2
+  },
+  "mine": {
+   "fps": 7,
+   "res": 2
+  },
+  "paint": {
+   "fps": 7,
+   "res": 2
+  },
+  "splash": {
+   "fps": 26,
+   "res": 1.75
+  },
+  "coverstart": {
+   "fps": 30,
+   "res": 1.5
+  },
+  "cover": {
+   "fps": 20,
+   "res": 1.5
+  },
+  "coverend": {
+   "fps": 26,
+   "res": 1.5
+  }
+ }
+}

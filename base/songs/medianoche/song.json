@@ -1,0 +1,17 @@
+{
+ "name": "Medianoche",
+ "order": 4,
+ "bpm": 140,
+ "stage": "noche",
+ "color": [
+  0.35,
+  0.4,
+  0.95
+ ],
+ "difficulties": [
+  "Facil",
+  "Normal",
+  "Dificil"
+ ],
+ "offset": 0
+}

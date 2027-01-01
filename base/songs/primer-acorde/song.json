@@ -1,0 +1,17 @@
+{
+ "name": "Primer Acorde",
+ "order": 1,
+ "bpm": 104,
+ "stage": "callejon",
+ "color": [
+  1,
+  0.55,
+  0.3
+ ],
+ "difficulties": [
+  "Facil",
+  "Normal",
+  "Dificil"
+ ],
+ "offset": 0
+}

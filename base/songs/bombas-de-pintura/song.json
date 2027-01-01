@@ -1,0 +1,17 @@
+{
+ "name": "Bombas de Pintura",
+ "order": 3,
+ "bpm": 128,
+ "stage": "azotea",
+ "color": [
+  1,
+  0.3,
+  0.65
+ ],
+ "difficulties": [
+  "Facil",
+  "Normal",
+  "Dificil"
+ ],
+ "offset": 0
+}
